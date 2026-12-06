@@ -9,7 +9,7 @@
 </td>
 <td width="57%" align="left">
 <h1>Hi, I'm Onkar Pawar 👋</h1>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=800&color=58A6FF&vCenter=true&width=460&height=60&lines=Computer+Engineering+Student;Exploring+Full-Stack+Development;Learning+Data+Structures+%26+Algorithms;Building+my+skills+one+step+at+a+time" alt="Animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=800&color=58A6FF&vCenter=true&width=460&height=60&lines=Computer+Engineering+Student;Exploring+Full-Stack+Development;Learning+Data+Structures+%26+Algorithms" alt="Animated introduction" />
 <p>Computer Engineering student interested in software development, problem solving, and building useful things with code.</p>
 <p>🌱 Learning every day · 💻 Exploring web development · 🤝 Open to learning and collaboration</p>
 </td>
@@ -71,6 +71,14 @@ I'm Onkar, a Computer Engineering student building a strong foundation in progra
 </tr>
 </table>
 
+## 📈 Contribution Activity
+
+<div align="center">
+
+[![Onkar's GitHub contribution activity](https://github-readme-activity-graph.vercel.app/graph?username=onkarpawar158-coder&theme=github-compact&hide_border=true&area=true)](https://github.com/onkarpawar158-coder)
+
+</div>
+
 ## 🤝 Let's Connect
 
 <div align="center">
@@ -81,6 +89,6 @@ I'm Onkar, a Computer Engineering student building a strong foundation in progra
 
 <br /><br />
 
-*Thanks for visiting — I'm learning, building, and improving one step at a time.*
+*Thanks for visiting — I'm learning, building, and improving every day.*
 
 </div>
