@@ -1,92 +1,85 @@
-<!-- Profile README - Onkar Pawar -->
+<!-- Onkar Pawar | GitHub Profile -->
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=31&duration=2600&pause=800&color=58A6FF&center=true&vCenter=true&width=700&lines=Hey%2C+I'm+Onkar+Pawar+%F0%9F%91%8B;Computer+Engineering+Student;Full-Stack+Development+Enthusiast;Building+Ideas+Into+Software" alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=780&height=70&lines=Hi%2C+I'm+Onkar+Pawar+%F0%9F%91%8B;Computer+Engineering+Student;Full-Stack+Development+Enthusiast;Learning+by+building+every+day" alt="Animated introduction: Onkar Pawar" />
 
-<br>
+<br />
 
-[![GitHub followers](https://img.shields.io/github/followers/onkarpawar158-coder?label=Followers&style=for-the-badge&logo=github&color=1f6feb)](https://github.com/onkarpawar158-coder)
-[![Profile Views](https://komarev.com/ghpvc/?username=onkarpawar158-coder&style=for-the-badge&color=58A6FF&label=PROFILE+VIEWS)](https://github.com/onkarpawar158-coder)
+<a href="https://github.com/onkarpawar158-coder"><img src="https://img.shields.io/badge/GitHub-onkarpawar158--coder-161b22?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
+<a href="mailto:onkarpawar158@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-161b22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email Onkar" /></a>
+<a href="https://linkedin.com/in/onkar-pawar-683316385"><img src="https://img.shields.io/badge/LinkedIn-Connect-161b22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn profile" /></a>
+
+<br /><br />
+
+<img src="https://komarev.com/ghpvc/?username=onkarpawar158-coder&style=flat-square&color=1f6feb&label=PROFILE+VISITS" alt="Profile visits" />
 
 </div>
 
-## 👨‍💻 About Me
+---
 
-I am a Computer Engineering student focused on building practical software solutions and continuously improving my development skills.
+## 👋 About Me
+
+I'm a Computer Engineering student who enjoys turning ideas into practical software and growing through hands-on projects.
 
 - 🎓 Studying Computer Engineering
-- 🌱 Learning **Data Structures & Algorithms** and modern web development
-- 💻 Interested in **Full-Stack Development** and software engineering
-- 🤝 Open to collaborations, projects, and learning opportunities
-- 🚀 Turning ideas into clean, useful, and maintainable applications
+- 🌱 Learning **Data Structures & Algorithms** and web development
+- 💻 Exploring **Full-Stack Development** and software engineering
+- 🤝 Open to collaboration, projects, and learning opportunities
 
-## 🛠️ Technology Stack
+## 🧰 Languages & Tools
 
-### Languages
+<div align="center">
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+**Languages**
 
-### Web Development
+<img src="https://skillicons.dev/icons?i=c,cpp,java,js&theme=dark" alt="C, C++, Java, and JavaScript icons" />
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+**Web**
 
-### Tools & Platforms
+<img src="https://skillicons.dev/icons?i=html,css&theme=dark" alt="HTML and CSS icons" />
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub, and Visual Studio Code icons" />
+
+</div>
 
 ## 🚀 Featured Project
 
 <table>
   <tr>
-    <td width="55%">
+    <td>
       <h3><a href="https://github.com/onkarpawar158-coder/oop-practical">oop-practical</a></h3>
-      <p>A C++ project demonstrating Object-Oriented Programming concepts and practical implementation.</p>
-      <p><b>Language:</b> C++ &nbsp;|&nbsp; <b>Status:</b> Public</p>
-      <a href="https://github.com/onkarpawar158-coder/oop-practical"><img src="https://img.shields.io/badge/View_Project-1f6feb?style=for-the-badge&logo=github&logoColor=white" /></a>
+      <p>A C++ practical project focused on Object-Oriented Programming concepts.</p>
+      <a href="https://github.com/onkarpawar158-coder/oop-practical"><img src="https://img.shields.io/badge/Explore%20the%20project-1f6feb?style=for-the-badge&logo=github&logoColor=white" alt="Explore oop-practical on GitHub" /></a>
     </td>
   </tr>
 </table>
 
-## 📈 GitHub Analytics
+## 📊 GitHub at a Glance
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=onkarpawar158-coder&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=onkarpawar158-coder&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=onkarpawar158-coder&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=false" alt="GitHub contribution statistics" />
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=onkarpawar158-coder&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=onkarpawar158-coder&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
+<br />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=onkarpawar158-coder&layout=compact&theme=github_dark&hide_border=true" alt="Most-used programming languages" />
 
 </div>
 
-## 🏆 GitHub Trophies
+## 🤝 Let's Connect
 
 <div align="center">
 
-[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=onkarpawar158-coder&theme=algolia&no-frame=true&no-bg=true&margin-w=4&row=1)](https://github.com/ryo-ma/github-profile-trophy)
+<a href="mailto:onkarpawar158@gmail.com"><img src="https://img.shields.io/badge/Email-onkarpawar158%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Onkar Pawar" /></a>
+<a href="https://linkedin.com/in/onkar-pawar-683316385"><img src="https://img.shields.io/badge/LinkedIn-Onkar%20Pawar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Onkar Pawar on LinkedIn" /></a>
+<a href="https://github.com/onkarpawar158-coder"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow Onkar Pawar on GitHub" /></a>
 
-</div>
+<br /><br />
 
-## 🤝 Connect With Me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-onkarpawar158--coder-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/onkarpawar158-coder)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Onkar_Pawar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/onkar-pawar-683316385)
-[![Email](https://img.shields.io/badge/Email-onkarpawar158%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:onkarpawar158@gmail.com)
-
-</div>
-
-<div align="center">
-
-### Thanks for visiting my profile!
-
-**Building one project at a time. Learning one concept at a time.**
+*Thanks for stopping by — I'm always learning, building, and improving.*
 
 </div>
