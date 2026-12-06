@@ -77,7 +77,6 @@ I'm Onkar, a Computer Engineering student building a strong foundation in progra
 [![Onkar's GitHub contribution summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=onkarpawar158-coder&theme=github_dark)](https://github.com/onkarpawar158-coder)
 
 [![Onkar's contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=onkarpawar158-coder&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&hide_border=true)](https://github.com/onkarpawar158-coder)
-
 </div>
 
 ## 🤝 Let's Connect
