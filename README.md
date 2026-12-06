@@ -71,7 +71,6 @@ I'm Onkar, a Computer Engineering student building a strong foundation in progra
 </tr>
 </table>
 
-## 📈 GitHub Contribution Status
 
 <div align="center">
 
