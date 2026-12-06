@@ -79,7 +79,7 @@ I am a Computer Engineering student focused on building practical software solut
 
 [![GitHub](https://img.shields.io/badge/GitHub-onkarpawar158--coder-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/onkarpawar158-coder)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Onkar_Pawar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/onkar-pawar-683316385)
-[![Email](https://img.shields.io/badge/Email-Get_in_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:)
+[![Email](https://img.shields.io/badge/Email-onkarpawar158%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:onkarpawar158@gmail.com)
 
 </div>
 
